@@ -34,16 +34,16 @@ public class CounterView : MonoBehaviour
 
         if (_enabled)
         {
-            _coroutine = StartCoroutine(IncreaseCounter(_counter));
+            _coroutine = StartCoroutine(IncreaseCounter());
         }
         else
         {
             if (_coroutine != null)
-                StopCoroutine(IncreaseCounter(_counter));
+                StopCoroutine(IncreaseCounter());
         }
     }
 
-    private IEnumerator IncreaseCounter(int counter)
+    private IEnumerator IncreaseCounter()
     {
         var wait = new WaitForSeconds(_delay);
         
